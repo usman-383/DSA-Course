@@ -1,87 +1,56 @@
 # Data Structures and Algorithms (DSA) — C++
 
-A practical learning repository for the **Data Structures and Algorithms (DSA)** course. This repository keeps course theory and C++ lab implementations organized in separate sections.
+A structured learning repository for the **Data Structures and Algorithms (DSA)** course, with practical implementations written in **C++** and a dedicated place for theory notes and learning materials.
 
-## Repository Overview
+The repository is organized by course topic and numbering so that programs, explanations, and future coursework remain easy to follow.
 
-| Section | Description |
+---
+
+## Repository Contents
+
+| Section | What you'll find |
 |---|---|
-| [Theory](./Theory/README.md) | Theory notes, concepts, explanations, and learning materials for DSA. |
-| [LAB](./LAB/README.md) | Practical lab exercises and C++ program implementations. |
+| [Theory](./Theory/README.md) | A dedicated section for DSA concepts, lecture notes, explanations, and study resources. |
+| [Lab Work](./LAB/README.md) | C++ practical exercises organized into numbered topic folders, with individual README files. |
 
-## Lab Folder Structure
+## Current Learning Progress
 
-The lab programs are organized into numbered topic folders:
+The practical work currently covers the following topics:
 
-| No. | Folder | Description |
+| Course area | Topics | Status |
 |---|---|---|
-| 1 | [General Operations](./LAB/1.%20General%20Operations/README.md) | Basic array operations, insertion, deletion, and searching. |
-| 2 | [Sorting Algorithms](./LAB/2.%20Sorting%20Algorithms/README.md) | Sorting algorithm notes and C++ implementations. |
+| General Operations | Array traversal, insertion, deletion, linear search, binary search | In progress |
+| Sorting Algorithms | Bubble Sort, Selection Sort, Insertion Sort | In progress |
+| Additional DSA Topics | Further data structures and algorithms | To be added |
 
-## 1. General Operations
+### 1. General Operations
 
-This section covers introductory array operations and searching algorithms.
+The first lab section focuses on basic array operations and searching:
 
-| No. | Program | Topic |
-|---|---|---|
-| 1 | [1 traversing.cpp](./LAB/1.%20General%20Operations/1%20traversing.cpp) | Array traversal |
-| 2 | [2.0 Insertion at start.cpp](./LAB/1.%20General%20Operations/2.0%20Insertion%20at%20start.cpp) | Insertion at the beginning |
-| 3 | [2.1 Insertion at midd.cpp](./LAB/1.%20General%20Operations/2.1%20Insertion%20at%20midd.cpp) | Insertion at a middle position |
-| 4 | [3.0 Deletion at first.cpp](./LAB/1.%20General%20Operations/3.0%20Deletion%20at%20first.cpp) | Deletion from the beginning |
-| 5 | [3.1 Deletion at middle.cpp](./LAB/1.%20General%20Operations/3.1%20Deletion%20at%20middle.cpp) | Deletion from a middle position |
-| 6 | [3.2 Deletion at end.cpp](./LAB/1.%20General%20Operations/3.2%20Deletion%20at%20end.cpp) | Deletion from the end |
-| 7 | [4.0 Linear search.cpp](./LAB/1.%20General%20Operations/4.0%20Linear%20search.cpp) | Linear search |
-| 8 | [4.1 Binary Search.cpp](./LAB/1.%20General%20Operations/4.1%20Binary%20Search.cpp) | Binary search |
+- Array traversal
+- Insertion at the beginning and middle
+- Deletion from the beginning, middle, and end
+- Linear Search
+- Binary Search
 
-## 2. Sorting Algorithms
+**Programs:** 8 C++ source files.
 
-This section currently includes notes and implementations for:
+[Explore General Operations →](./LAB/1.%20General%20Operations/README.md)
+
+### 2. Sorting Algorithms
+
+The second lab section contains introductory material and different practice implementations of:
 
 - Bubble Sort
 - Selection Sort
 - Insertion Sort
+- Function-based implementations and operation counters where covered in the files
 
-See the [Sorting Algorithms README](./LAB/2.%20Sorting%20Algorithms/README.md) for the files and topic details.
+**Programs:** 11 C++ source files.
 
-## Requirements
+[Explore Sorting Algorithms →](./LAB/2.%20Sorting%20Algorithms/README.md)
 
-- C++ compiler, such as **g++**.
-- Code editor or IDE, such as **Visual Studio Code**.
-- Terminal or command prompt to compile and run programs.
-
-## Compile and Run a Program
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/usman-383/DSA-Course.git
-   ```
-
-2. Move into the required topic folder. For example:
-
-   ```bash
-   cd "DSA-Course/LAB/1. General Operations"
-   ```
-
-3. Compile a source file:
-
-   ```bash
-   g++ "1 traversing.cpp" -o traversing
-   ```
-
-4. Run the compiled program:
-
-   ```bash
-   ./traversing
-   ```
-
-On Windows, run the generated executable with:
-
-```powershell
-.\traversing.exe
-```
-
-Change the source filename and executable name when running a different program. Keep quotation marks around filenames containing spaces.
+---
 
 ## Repository Structure
 
@@ -104,7 +73,88 @@ DSA-Course/
     │   └── 4.1 Binary Search.cpp
     └── 2. Sorting Algorithms/
         ├── README.md
-        └── Sorting algorithm C++ files
+        ├── 5.0 Sorting Algorithm.cpp
+        ├── 5.1 Bubble sort.cpp
+        ├── 5.1.1 Bubble sort (Functions).cpp
+        ├── 5.1.2 Bubble sort(Functions + Counters).cpp
+        ├── 5.2 Selection sort.cpp
+        ├── 5.2.1 Selection sort.cpp
+        ├── 5.2.2 Selection sort(Function).cpp
+        ├── 5.3 Insertion sort.cpp
+        ├── 5.3.0 Insertion sort.cpp
+        ├── 5.3.1 Insertion sort(Function).cpp
+        └── 5.3.2 Insertion sort(Count).cpp
 ```
 
-*This README will be updated as additional theory materials, lab topics, and C++ implementations are added.*
+---
+
+## Getting Started
+
+### Requirements
+
+- **C++ compiler:** g++ (GCC) or another compiler that supports the C++ standard used by the source file.
+- **Code editor/IDE:** Visual Studio Code or any editor of your choice.
+- **Terminal:** Linux terminal or Windows PowerShell/Command Prompt.
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/usman-383/DSA-Course.git
+cd DSA-Course
+```
+
+### 2. Open a Lab Topic
+
+For example, to open the General Operations folder:
+
+```bash
+cd "LAB/1. General Operations"
+```
+
+### 3. Compile a C++ Program
+
+```bash
+g++ "1 traversing.cpp" -o traversing
+```
+
+### 4. Run the Program
+
+On Linux:
+
+```bash
+./traversing
+```
+
+On Windows PowerShell:
+
+```powershell
+.\traversing.exe
+```
+
+When compiling another program, replace the source filename and executable name. Keep quotation marks around filenames that contain spaces or special characters.
+
+---
+
+## How to Use This Repository
+
+1. Start with the relevant theory or lecture material when available.
+2. Open the corresponding lab topic folder.
+3. Read the folder's README to understand the included programs.
+4. Compile and run the C++ examples.
+5. Practice by tracing the logic, changing test inputs, and implementing the concept yourself.
+
+## Repository Organization Guidelines
+
+- Keep theory materials inside the `Theory/` directory.
+- Keep practical C++ programs inside `LAB/`.
+- Use numbered topic folders to follow the course sequence.
+- Add or update the relevant README whenever new topics or programs are added.
+- Preserve the original course filenames and numbering wherever possible.
+
+## Future Additions
+
+As the course progresses, this repository can be extended with further topics such as additional sorting methods, data structures, trees, graphs, and algorithm analysis. These are planned areas, not yet listed as completed practical work.
+
+---
+
+*This repository is maintained as a learning record for the Data Structures and Algorithms course. Content and practical implementations will be added as the course progresses.*
