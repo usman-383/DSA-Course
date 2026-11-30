@@ -1,41 +1,89 @@
-# DSA Lab
+# LAB — DSA Practical Work
 
-This folder contains practical exercises and program implementations for the **Data Structures and Algorithms (DSA)** course. The lab work is currently written in C++.
+This folder contains the practical exercises and C++ program implementations for the **Data Structures and Algorithms (DSA)** course.
+
+The lab is organized into numbered topic folders. Each topic folder has its own README with a list of programs, descriptions, and instructions.
 
 ## Purpose
 
-- Practice DSA concepts through programming.
-- Understand how common operations work step by step.
-- Keep lab programs organized by topic or operation.
-- Build practical problem-solving and coding skills.
+- Practice DSA concepts through C++ programming.
+- Understand common operations and algorithms step by step.
+- Keep practical work organized by topic and course numbering.
+- Develop problem-solving and programming skills through implementation.
 
 ## Folder Structure
 
-| No. | Folder | Description |
+| No. | Folder | Topics and contents |
 |---|---|---|
-| 1 | [General Operations](./1.%20General%20Operations/README.md) | Programs covering basic array operations, searching, and related introductory exercises. |
-| 2 | [Sorting Algorithms](./2.%20Sorting%20Algorithms/README.md) | Notes and C++ implementations of sorting algorithms. |
+| 1 | [1. General Operations](./1.%20General%20Operations/README.md) | Array traversal, insertion, deletion, linear search, and binary search. |
+| 2 | [2. Sorting Algorithms](./2.%20Sorting%20Algorithms/README.md) | Sorting overview, Bubble Sort, Selection Sort, and Insertion Sort. |
 
-## Working With the Programs
+## 1. General Operations
 
-1. Open a program using a C++ editor or IDE.
-2. Compile the source file with a C++ compiler.
-3. Run the compiled program and observe its output.
-4. Modify the input or values to practice the operation.
+This section covers introductory array operations and searching techniques.
 
-Example compilation using g++:
+- Array traversal
+- Insertion at the beginning and middle
+- Deletion from the beginning, middle, and end
+- Linear Search
+- Binary Search
 
-```bash
-g++ "filename.cpp" -o program
-./program
+See the [1. General Operations README](./1.%20General%20Operations/README.md) for the complete program list and details.
+
+## 2. Sorting Algorithms
+
+This section contains introductory notes and C++ practice programs for:
+
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+
+See the [2. Sorting Algorithms README](./2.%20Sorting%20Algorithms/README.md) for the complete file list and descriptions.
+
+## Working With the C++ Programs
+
+### Requirements
+
+- A C++ compiler, such as **g++**.
+- A code editor or IDE, such as **Visual Studio Code**.
+- A terminal or command prompt.
+
+### Compile and Run
+
+1. Open the required topic folder in your terminal.
+2. Compile the source file. Keep quotation marks around filenames containing spaces.
+
+   ```bash
+   g++ "filename.cpp" -o program
+   ```
+
+3. Run the generated executable:
+
+   ```bash
+   ./program
+   ```
+
+On Windows, run the executable using:
+
+```powershell
+.\program.exe
 ```
 
-Replace `filename.cpp` with the actual source filename. If a filename contains spaces, keep it inside quotation marks.
+Replace `filename.cpp` and `program` with the actual source filename and your preferred executable name.
+
+## Learning Progress
+
+The practical work currently progresses through these areas:
+
+1. Basic array operations and searching.
+2. Sorting algorithms and their implementations.
+
+Additional DSA topics and practical programs will be added as the course progresses. The numbered folder structure will be maintained to keep the lab work organized.
 
 ## Related Section
 
-- [DSA Theory](../Theory/README.md) — theory notes and learning materials.
+- [DSA Theory](../Theory/README.md) — theory notes, concepts, and learning materials.
 
 ---
 
-*Part of the DSA Course repository.*
+*Part of the [DSA Course repository](../README.md).*
