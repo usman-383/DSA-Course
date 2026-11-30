@@ -11,9 +11,10 @@ This folder contains practical exercises and program implementations for the **D
 
 ## Folder Structure
 
-| Folder | Description |
-|---|---|
-| [General Operations](./General%20Operations/README.md) | Programs covering basic array operations, searching, and related introductory exercises. |
+| No. | Folder | Description |
+|---|---|---|
+| 1 | [General Operations](./1.%20General%20Operations/README.md) | Programs covering basic array operations, searching, and related introductory exercises. |
+| 2 | [Sorting Algorithms](./2.%20Sorting%20Algorithms/README.md) | Notes and C++ implementations of sorting algorithms. |
 
 ## Working With the Programs
 
