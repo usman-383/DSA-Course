@@ -1,5 +1,10 @@
-# Algorithms
+# Sorting Algorithms
 
-This folder contains C++ implementations and practice programs for algorithms covered in the DSA course.
+This folder contains C++ notes, implementations, and practice programs for sorting algorithms covered in the DSA course.
 
-Topics and source files will be added here as the course progresses.
+## Topics
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+
+Additional sorting algorithms and practice programs will be added as the course progresses.
