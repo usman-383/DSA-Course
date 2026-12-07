@@ -9,6 +9,7 @@ The files are arranged by topic and follow the numbering used in the course mate
 1. Bubble Sort
 2. Selection Sort
 3. Insertion Sort
+4. Merge Sort
 
 ## Program Files
 
@@ -43,6 +44,12 @@ The files are arranged by topic and follow the numbering used in the course mate
 | [5.3.1 Insertion sort(Function).cpp](./5.3.1%20Insertion%20sort(Function).cpp) | Insertion Sort implementation using a function. |
 | [5.3.2 Insertion sort(Count).cpp](./5.3.2%20Insertion%20sort(Count).cpp) | Insertion Sort implementation with operation counting. |
 
+### 5.4 — Merge Sort
+
+| File | Description |
+|---|---|
+| [5.4 Merge sort.cpp](./5.4%20Merge%20sort.cpp) | Merge Sort implementation using recursive division and merging of array sections. |
+
 ## How to Compile and Run
 
 1. Open a terminal in this folder.
@@ -56,10 +63,17 @@ g++ "5.1 Bubble sort.cpp" -o bubble_sort
 ./bubble_sort
 ```
 
+To compile and run the Merge Sort program:
+
+```bash
+g++ "5.4 Merge sort.cpp" -o merge_sort
+./merge_sort
+```
+
 On Windows, run the executable with:
 
 ```powershell
-.\bubble_sort.exe
+.\merge_sort.exe
 ```
 
 Replace the source filename and executable name when compiling a different program. Keep quotation marks around filenames containing spaces or special characters.
@@ -79,7 +93,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.3 Insertion sort.cpp
 ├── 5.3.0 Insertion sort.cpp
 ├── 5.3.1 Insertion sort(Function).cpp
-└── 5.3.2 Insertion sort(Count).cpp
+├── 5.3.2 Insertion sort(Count).cpp
+└── 5.4 Merge sort.cpp
 ```
 
 ## Notes
