@@ -67,6 +67,12 @@ The files are arranged by topic and follow the numbering used in the course mate
 | [5.5.4.4 4-Head Recursion.cpp](./5.5.4.4%204-Head%20Recursion.cpp) | Demonstrates head recursion: `fun()` makes the recursive call first, then prints the number while the calls return. |
 | [5.5.4.5 5-Tree Recursion.cpp](./5.5.4.5%205-Tree%20Recursion.cpp) | Demonstrates tree recursion: each call to `fun()` makes two recursive calls with `n - 1`. |
 
+### 5.6 — Quick Sort
+
+| File | Description |
+|---|---|
+| [5.6 Quick-Sort.cpp](./5.6%20Quick-Sort.cpp) | Quick Sort topic placeholder; the uploaded file currently contains only a comment. |
+
 ## How to Compile and Run
 
 1. Open a terminal in this folder.
@@ -122,7 +128,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.5.4.2 2-Indirect Recursion.cpp
 ├── 5.5.4.3 3-Tail Recursion.cpp
 ├── 5.5.4.4 4-Head Recursion.cpp
-└── 5.5.4.5 5-Tree Recursion.cpp
+├── 5.5.4.5 5-Tree Recursion.cpp
+└── 5.6 Quick-Sort.cpp
 ```
 
 ## Notes
