@@ -64,6 +64,7 @@ The files are arranged by topic and follow the numbering used in the course mate
 | [5.5.4.1 1-Direct Recursion.cpp](./5.5.4.1%201-Direct%20Recursion.cpp) | Demonstrates direct recursion by printing a number and calling the same function with the value decreased by one. |
 | [5.5.4.2 2-Indirect Recursion.cpp](./5.5.4.2%202-Indirect%20Recursion.cpp) | Demonstrates indirect recursion: `fun1()` and `fun2()` call each other, decreasing the value until it reaches zero or less. |
 | [5.5.4.3 3-Tail Recursion.cpp](./5.5.4.3%203-Tail%20Recursion.cpp) | Demonstrates tail recursion: `fun()` prints the current number and then makes its recursive call with `n - 1`. |
+| [5.5.4.4 4-Head Recursion.cpp](./5.5.4.4%204-Head%20Recursion.cpp) | Demonstrates head recursion: `fun()` makes the recursive call first, then prints the number while the calls return. |
 
 ## How to Compile and Run
 
@@ -118,7 +119,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.5.4 Recursion Types.cpp
 ├── 5.5.4.1 1-Direct Recursion.cpp
 ├── 5.5.4.2 2-Indirect Recursion.cpp
-└── 5.5.4.3 3-Tail Recursion.cpp
+├── 5.5.4.3 3-Tail Recursion.cpp
+└── 5.5.4.4 4-Head Recursion.cpp
 ```
 
 ## Notes
