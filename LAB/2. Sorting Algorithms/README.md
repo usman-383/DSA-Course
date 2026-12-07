@@ -10,6 +10,7 @@ The files are arranged by topic and follow the numbering used in the course mate
 2. Selection Sort
 3. Insertion Sort
 4. Merge Sort
+5. Recursion
 
 ## Program Files
 
@@ -51,6 +52,12 @@ The files are arranged by topic and follow the numbering used in the course mate
 | [5.4 Merge sort.cpp](./5.4%20Merge%20sort.cpp) | Merge Sort implementation using recursive division and merging of array sections. |
 | [5.4.1 Merge sort.cpp](./5.4.1%20Merge%20sort.cpp) | Another Merge Sort implementation, with comments explaining the merge steps and output formatting. |
 
+### 5.5 — Recursion
+
+| File | Description |
+|---|---|
+| [5.5 Recursion.cpp](./5.5%20Recursion.cpp) | Recursion topic placeholder; the uploaded file currently contains only a comment. |
+
 ## How to Compile and Run
 
 1. Open a terminal in this folder.
@@ -64,7 +71,7 @@ g++ "5.1 Bubble sort.cpp" -o bubble_sort
 ./bubble_sort
 ```
 
-To compile and run the latest Merge Sort example:
+To compile and run a sorting example:
 
 ```bash
 g++ "5.4.1 Merge sort.cpp" -o merge_sort
@@ -96,7 +103,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.3.1 Insertion sort(Function).cpp
 ├── 5.3.2 Insertion sort(Count).cpp
 ├── 5.4 Merge sort.cpp
-└── 5.4.1 Merge sort.cpp
+├── 5.4.1 Merge sort.cpp
+└── 5.5 Recursion.cpp
 ```
 
 ## Notes
