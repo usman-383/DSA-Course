@@ -61,6 +61,7 @@ The files are arranged by topic and follow the numbering used in the course mate
 | [5.5.2 Recursion Example-2.cpp](./5.5.2%20Recursion%20Example-2.cpp) | Ascending-order recursion example; as currently written, its condition prevents the recursive calls from starting when the initial value is 1. |
 | [5.5.3 Recursion Factorial.cpp](./5.5.3%20Recursion%20Factorial.cpp) | Calculates the factorial of an entered number using a recursive function. |
 | [5.5.4 Recursion Types.cpp](./5.5.4%20Recursion%20Types.cpp) | Notes describing direct, indirect, tail, head-tail, tree, and nested recursion. |
+| [5.5.4.1 1-Direct Recursion.cpp](./5.5.4.1%201-Direct%20Recursion.cpp) | Demonstrates direct recursion by printing a number and calling the same function with the value decreased by one. |
 
 ## How to Compile and Run
 
@@ -112,7 +113,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.5.1 Recursion Example.cpp
 ├── 5.5.2 Recursion Example-2.cpp
 ├── 5.5.3 Recursion Factorial.cpp
-└── 5.5.4 Recursion Types.cpp
+├── 5.5.4 Recursion Types.cpp
+└── 5.5.4.1 1-Direct Recursion.cpp
 ```
 
 ## Notes
