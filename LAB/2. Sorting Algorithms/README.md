@@ -114,7 +114,9 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.5.2 Recursion Example-2.cpp
 ├── 5.5.3 Recursion Factorial.cpp
 ├── 5.5.4 Recursion Types.cpp
-└── 5.5.4.1 1-Direct Recursion.cpp
+├── 5.5.4.1 1-Direct Recursion.cpp
+├── 5.5.4.2 2-Indirect Recursion.cpp
+└── 5.5.4.3 3-Tail Recursion.cpp
 ```
 
 ## Notes
