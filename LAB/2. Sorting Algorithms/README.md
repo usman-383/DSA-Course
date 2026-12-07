@@ -59,6 +59,7 @@ The files are arranged by topic and follow the numbering used in the course mate
 | [5.5 Recursion.cpp](./5.5%20Recursion.cpp) | Recursion topic placeholder; the uploaded file currently contains only a comment. |
 | [5.5.1 Recursion Example.cpp](./5.5.1%20Recursion%20Example.cpp) | Simple recursive function intended to print a positive integer in descending order. |
 | [5.5.2 Recursion Example-2.cpp](./5.5.2%20Recursion%20Example-2.cpp) | Ascending-order recursion example; as currently written, its condition prevents the recursive calls from starting when the initial value is 1. |
+| [5.5.3 Recursion Factorial.cpp](./5.5.3%20Recursion%20Factorial.cpp) | Calculates the factorial of an entered number using a recursive function. |
 
 ## How to Compile and Run
 
@@ -108,7 +109,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.4.1 Merge sort.cpp
 ├── 5.5 Recursion.cpp
 ├── 5.5.1 Recursion Example.cpp
-└── 5.5.2 Recursion Example-2.cpp
+├── 5.5.2 Recursion Example-2.cpp
+└── 5.5.3 Recursion Factorial.cpp
 ```
 
 ## Notes
