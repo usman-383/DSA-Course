@@ -72,6 +72,7 @@ The files are arranged by topic and follow the numbering used in the course mate
 | File | Description |
 |---|---|
 | [5.6 Quick-Sort.cpp](./5.6%20Quick-Sort.cpp) | Quick Sort topic placeholder; the uploaded file currently contains only a comment. |
+| [5.6.1 Quick-Sort.cpp](./5.6.1%20Quick-Sort.cpp) | Implements Quick Sort using the last array element as the pivot, a partition function, and recursive calls to sort both partitions. |
 
 ## How to Compile and Run
 
@@ -129,7 +130,8 @@ Replace the source filename and executable name when compiling a different progr
 ├── 5.5.4.3 3-Tail Recursion.cpp
 ├── 5.5.4.4 4-Head Recursion.cpp
 ├── 5.5.4.5 5-Tree Recursion.cpp
-└── 5.6 Quick-Sort.cpp
+├── 5.6 Quick-Sort.cpp
+└── 5.6.1 Quick-Sort.cpp
 ```
 
 ## Notes
