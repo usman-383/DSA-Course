@@ -2,7 +2,7 @@
 
 A structured learning repository for the **Data Structures and Algorithms (DSA)** course. It contains practical implementations written in **C++**, along with a dedicated section for theory notes and learning materials.
 
-The repository is organized into numbered topic folders to keep course programs, explanations, and future coursework easy to find and follow.
+The repository is organized into numbered topic folders so that course programs, explanations, and future coursework are easy to find and follow. The practical files preserve their original course filenames and numbering wherever possible.
 
 ---
 
@@ -10,24 +10,25 @@ The repository is organized into numbered topic folders to keep course programs,
 
 | Section | Description |
 |---|---|
-| [Theory](./Theory/README.md) | A dedicated place for DSA concepts, lecture notes, explanations, and study materials. |
+| [Theory](./Theory/README.md) | DSA concepts, lecture notes, explanations, and study materials. |
 | [Lab Work](./LAB/README.md) | C++ practical exercises organized into numbered topic folders, each with its own README. |
 
 ## Current Learning Progress
 
-The practical work is currently organized into the following areas:
+The practical work currently covers four areas:
 
 | No. | Course area | Topics covered |
 |---|---|---|
 | 1 | General Operations | Array traversal, insertion, deletion, linear search, and binary search. |
 | 2 | Sorting Algorithms | Sorting overview, Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort. |
 | 3 | Recursion and its Type | Recursion fundamentals, factorial, direct, indirect, tail, head, and tree recursion. |
+| 4 | Linked List | Node creation, traversal, insertion, deletion, and searching in a singly linked list. |
 
 ## Lab Sections
 
 ### 1. General Operations
 
-This section focuses on introductory array operations and searching techniques:
+Introductory array operations and searching techniques:
 
 - Array traversal
 - Insertion at the beginning and middle
@@ -41,7 +42,7 @@ This section focuses on introductory array operations and searching techniques:
 
 ### 2. Sorting Algorithms
 
-This section contains sorting practice programs and implementations:
+Sorting practice programs and implementations:
 
 - Sorting algorithm overview
 - Bubble Sort
@@ -57,7 +58,7 @@ This section contains sorting practice programs and implementations:
 
 ### 3. Recursion and its Type
 
-This section introduces recursion and demonstrates different recursion patterns:
+An introduction to recursion and different recursion patterns:
 
 - Introduction to recursion
 - Recursive examples and factorial
@@ -73,6 +74,25 @@ Nested recursion is also mentioned in the theory notes.
 
 [Explore Recursion and its Type](./LAB/3.%20Recursion%20and%20its%20type/README.md)
 
+### 4. Linked List
+
+This section introduces the singly linked list and its basic operations:
+
+- Creating nodes and connecting them
+- Traversing a linked list
+- Insertion at the beginning
+- Insertion at the end
+- Insertion at a given position
+- Deletion at the beginning
+- Deletion at the end
+- Deletion at a given position
+- Searching for a value
+- Finding a value and its position
+
+**Programs:** 12 C++ files. Currently, 10 contain program source code and 2 are comment-only placeholder files.
+
+[Explore Linked List](./LAB/4.%20Linked%20list/README.md)
+
 ---
 
 ## Repository Structure
@@ -86,44 +106,19 @@ DSA-Course/
     ├── README.md
     ├── 1. General Operations/
     │   ├── README.md
-    │   ├── 1 traversing.cpp
-    │   ├── 2.0 Insertion at start.cpp
-    │   ├── 2.1 Insertion at midd.cpp
-    │   ├── 3.0 Deletion at first.cpp
-    │   ├── 3.1 Deletion at middle.cpp
-    │   ├── 3.2 Deletion at end.cpp
-    │   ├── 4.0 Linear search.cpp
-    │   └── 4.1 Binary Search.cpp
+    │   └── 8 C++ program files
     ├── 2. Sorting Algorithms/
     │   ├── README.md
-    │   ├── 5.0 Sorting Algorithm.cpp
-    │   ├── 5.1 Bubble sort.cpp
-    │   ├── 5.1.1 Bubble sort (Functions).cpp
-    │   ├── 5.1.2 Bubble sort(Functions + Counters).cpp
-    │   ├── 5.2 Selection sort.cpp
-    │   ├── 5.2.1 Selection sort.cpp
-    │   ├── 5.2.2 Selection sort(Function).cpp
-    │   ├── 5.3 Insertion sort.cpp
-    │   ├── 5.3.0 Insertion sort.cpp
-    │   ├── 5.3.1 Insertion sort(Function).cpp
-    │   ├── 5.3.2 Insertion sort(Count).cpp
-    │   ├── 5.4 Merge sort.cpp
-    │   ├── 5.4.1 Merge sort.cpp
-    │   ├── 5.6 Quick-Sort.cpp
-    │   └── 5.6.1 Quick-Sort.cpp
-    └── 3. Recursion and its type/
+    │   └── 15 C++ program files
+    ├── 3. Recursion and its type/
+    │   ├── README.md
+    │   └── 10 C++ program files
+    └── 4. Linked list/
         ├── README.md
-        ├── 5.5 Recursion.cpp
-        ├── 5.5.1 Recursion Example.cpp
-        ├── 5.5.2 Recursion Example-2.cpp
-        ├── 5.5.3 Recursion Factorial.cpp
-        ├── 5.5.4 Recursion Types.cpp
-        ├── 5.5.4.1 1-Direct Recursion.cpp
-        ├── 5.5.4.2 2-Indirect Recursion.cpp
-        ├── 5.5.4.3 3-Tail Recursion.cpp
-        ├── 5.5.4.4 4-Head Recursion.cpp
-        └── 5.5.4.5 5-Tree Recursion.cpp
+        └── 12 C++ files
 ```
+
+For the complete list of practical files and their descriptions, open the README inside each topic folder.
 
 ---
 
@@ -167,7 +162,7 @@ g++ "1 traversing.cpp" -o traversing
 **Windows PowerShell:**
 
 ```powershell
-.\\traversing.exe
+.\traversing.exe
 ```
 
 When compiling another program, replace the source filename and executable name. Keep quotation marks around filenames that contain spaces.
@@ -187,10 +182,11 @@ When compiling another program, replace the source filename and executable name.
 - Use numbered topic folders to follow the course sequence.
 - Add or update the relevant README whenever new topics or programs are added.
 - Preserve the original course filenames and numbering wherever possible.
+- Keep documentation aligned with the actual files in each folder.
 
 ## Future Additions
 
-As the course progresses, this repository can be extended with further topics such as additional data structures, trees, graphs, and algorithm analysis. These are possible future areas and are not presented as completed practical work.
+As the course progresses, this repository can be extended with further topics such as stacks, queues, trees, graphs, and algorithm analysis. These are possible future areas and are not presented as completed practical work.
 
 ---
 
