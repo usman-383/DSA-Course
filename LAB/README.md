@@ -18,6 +18,7 @@ The lab is organized into numbered topic folders. Each topic folder has its own 
 | 1 | [1. General Operations](./1.%20General%20Operations/README.md) | Array traversal, insertion, deletion, linear search, and binary search. |
 | 2 | [2. Sorting Algorithms](./2.%20Sorting%20Algorithms/README.md) | Sorting overview, Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort. |
 | 3 | [3. Recursion and its type](./3.%20Recursion%20and%20its%20type/README.md) | Recursion fundamentals, factorial, and practical examples of direct, indirect, tail, head, and tree recursion. |
+| 4 | [4. Linked list](./4.%20Linked%20list/README.md) | Linked List concepts and practical C++ implementations (to be added). |
 
 ## 1. General Operations
 
@@ -60,6 +61,12 @@ This section introduces recursion and demonstrates different recursion patterns 
 
 The theory notes also mention nested recursion. See the [3. Recursion and its type README](./3.%20Recursion%20and%20its%20type/README.md) for the complete source-file list and descriptions.
 
+## 4. Linked List
+
+This section will contain C++ practical programs related to Linked Lists as the course progresses.
+
+See the [4. Linked list README](./4.%20Linked%20list/README.md) for updates.
+
 ## Working With the C++ Programs
 
 ### Requirements
@@ -96,6 +103,7 @@ The practical work is currently organized into these areas:
 1. General array operations and searching.
 2. Sorting algorithms and their implementations.
 3. Recursion fundamentals and recursion types.
+4. Linked List concepts and implementations (folder created; practical programs to be added).
 
 More DSA topics and practical programs can be added as the course progresses. The numbered folder structure will be maintained to keep the lab work organized.
 
