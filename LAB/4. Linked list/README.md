@@ -6,37 +6,49 @@ A linked list is a linear data structure made up of nodes. Each node stores data
 
 ## Topics Covered
 
-- Introduction to a linked list and node structure
+- Introduction to a linked lists and node structure
 - Creating and linking nodes
 - Traversing and displaying a linked list
 - Insertion at the beginning
 - Insertion at the end
 - Insertion at a given position
 - Deletion at the beginning
-- Searching for a value and its position (planned files)
+- Deletion at the end
+- Deletion at a given position
+- Searching for a value
+- Searching for a value and its position
 
 ## Program List
 
 | No. | Program | Description | Status |
 |---|---|---|---|
-| 5.7 | [Linked-List.cpp](./5.7%20Linked-List.cpp) | Linked List introductory program placeholder. | Empty file |
-| 5.7.1 | [Linked-List.cpp](./5.7.1%20Linked-List.cpp) | Creates three nodes, links them, and displays their data. | Available |
-| 5.7.2 | [Linked List Insertion At Beganning.cpp](./5.7.2%20Linked%20List%20Insertion%20At%20Beganning.cpp) | Inserts a new node at the beginning of the list. | Available |
-| 5.7.3 | [Linked-list Insertion At Begnning (Multiple Times).cpp](./5.7.3%20Linked-list%20Insertion%20At%20Begnning%20(Multiple%20Times).cpp) | Inserts multiple nodes at the beginning using a head pointer passed by reference. | Available |
-| 5.7.4 | [Linked-list Insertion At End.cpp](./5.7.4%20Linked-list%20Insertion%20At%20End.cpp) | Inserts a new node at the end of the list. | Available |
-| 5.7.5 | [Linked-List Insertion At Given Position.cpp](./5.7.5%20Linked-List%20Insertion%20At%20Given%20Position.cpp) | Inserts a new node at a specified position. | Available |
-| 5.7.6 | [Linked-list Deletion.cpp](./5.7.6%20Linked-list%20Deletion.cpp) | General linked-list deletion program placeholder. | Empty file |
-| 5.7.7 | [Linked-List Deletion At Beganing.cpp](./5.7.7%20Linked-List%20Deletion%20At%20Beganing.cpp) | Demonstrates deletion of the first node. | Available; review needed |
-| 5.7.8 | [Linked-List Deletion At End.cpp](./5.7.8%20Linked-List%20Deletion%20At%20End.cpp) | Deletion of the last node. | Empty file |
-| 5.7.9 | [Linked-list Deletion at Given position.cpp](./5.7.9%20Linked-list%20Deletion%20at%20Given%20position.cpp) | Deletion of a node at a specified position. | Empty file |
-| 5.7.10 | [Linked-list Searching value.cpp](./5.7.10%20Linked-list%20Searching%20value.cpp) | Searching for a value in the linked list. | Empty file |
-| 5.7.11 | [Linked-list Searching value and position.cpp](./5.7.11%20Linked-list%20Searching%20value%20and%20position.cpp) | Searching for a value and reporting its position. | Empty file |
+| 5.7 | [Linked-List.cpp](./5.7%20Linked-List.cpp) | Introductory linked-list file. It currently contains only a comment. | Comment only — no program |
+| 5.7.1 | [Linked-List.cpp](./5.7.1%20Linked-List.cpp) | Creates three nodes, links them, and displays their data. | Source code available |
+| 5.7.2 | [Linked List Insertion At Beganning.cpp](./5.7.2%20Linked%20List%20Insertion%20At%20Beganning.cpp) | Inserts a new node at the beginning of the list. | Source code available |
+| 5.7.3 | [Linked-list Insertion At Begnning (Multiple Times).cpp](./5.7.3%20Linked-list%20Insertion%20At%20Begnning%20(Multiple%20Times).cpp) | Inserts multiple nodes at the beginning using a head pointer passed by reference. | Source code available |
+| 5.7.4 | [Linked-list Insertion At End.cpp](./5.7.4%20Linked-list%20Insertion%20At%20End.cpp) | Inserts a new node at the end of the list. | Source code available |
+| 5.7.5 | [Linked-List Insertion At Given Position.cpp](./5.7.5%20Linked-List%20Insertion%20At%20Given%20Position.cpp) | Inserts a new node at a specified position. | Source code available |
+| 5.7.6 | [Linked-list Deletion.cpp](./5.7.6%20Linked-list%20Deletion.cpp) | General linked-list deletion file. It currently contains only a comment. | Comment only — no program |
+| 5.7.7 | [Linked-List Deletion At Beganing.cpp](./5.7.7%20Linked-List%20Deletion%20At%20Beganing.cpp) | Demonstrates deletion of the first node. | Source code available — compile issues found |
+| 5.7.8 | [Linked-List Deletion At End.cpp](./5.7.8%20Linked-List%20Deletion%20At%20End.cpp) | Demonstrates deletion of the last node. | Source code available |
+| 5.7.9 | [Linked-list Deletion at Given position.cpp](./5.7.9%20Linked-list%20Deletion%20at%20Given%20position.cpp) | Deletes a node at a specified position. | Source code available |
+| 5.7.10 | [Linked-list Searching value.cpp](./5.7.10%20Linked-list%20Searching%20value.cpp) | Searches for a value in the linked list. | Source code available |
+| 5.7.11 | [Linked-list Searching value and position.cpp](./5.7.11%20Linked-list%20Searching%20value%20and%20position.cpp) | Searches for a value and reports its position. | Source code available |
+
+## Files Without Program Code
+
+After checking the actual contents of every C++ file in this folder, **two files do not contain a program**:
+
+1. `5.7 Linked-List.cpp` — contains only the comment `//Linked list`.
+2. `5.7.6 Linked-list Deletion.cpp` — contains only the comment `//Linked list deletion`.
+
+These files are not zero-byte files, but they have no executable C++ source code yet. The remaining ten C++ files contain source code.
 
 ## Important Notes
 
-- Files marked **Empty file** are currently present in the repository but contain no source code yet.
-- The source file `5.7.7 Linked-List Deletion At Beganing.cpp` currently contains issues such as a duplicate `head` declaration and `Null` written with incorrect capitalization. It may not compile as it is. The original source has been left unchanged.
-- File names are preserved as they currently appear in the repository.
+- `5.7.7 Linked-List Deletion At Beganing.cpp` has apparent compile issues: `head` is declared twice, and `Null` is used instead of the C++ null pointer constant `NULL` or `nullptr`. The original source has not been changed.
+- The status above describes whether source code is present; it does not mean every available program has been compiled or tested.
+- File names are preserved exactly as they appear in the repository.
 
 ## Compile and Run
 
@@ -55,7 +67,7 @@ g++ "filename.cpp" -o program
 
 ```powershell
 g++ "filename.cpp" -o program
-.\\program.exe
+.\program.exe
 ```
 
 Replace `filename.cpp` with the exact source filename.
