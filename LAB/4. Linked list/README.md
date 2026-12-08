@@ -1,5 +1,84 @@
 # 4. Linked List
 
-This folder contains C++ lab programs related to Linked Lists.
+This folder contains C++ practical programs for learning **Singly Linked Lists** and their basic operations.
 
-Topics and practical programs will be added here as we cover them in the DSA lab.
+A linked list is a linear data structure made up of nodes. Each node stores data and a pointer to the next node. The last node points to `NULL`.
+
+## Topics Covered
+
+- Introduction to a linked list and node structure
+- Creating and linking nodes
+- Traversing and displaying a linked list
+- Insertion at the beginning
+- Insertion at the end
+- Insertion at a given position
+- Deletion at the beginning
+- Searching for a value and its position (planned files)
+
+## Program List
+
+| No. | Program | Description | Status |
+|---|---|---|---|
+| 5.7 | [Linked-List.cpp](./5.7%20Linked-List.cpp) | Linked List introductory program placeholder. | Empty file |
+| 5.7.1 | [Linked-List.cpp](./5.7.1%20Linked-List.cpp) | Creates three nodes, links them, and displays their data. | Available |
+| 5.7.2 | [Linked List Insertion At Beganning.cpp](./5.7.2%20Linked%20List%20Insertion%20At%20Beganning.cpp) | Inserts a new node at the beginning of the list. | Available |
+| 5.7.3 | [Linked-list Insertion At Begnning (Multiple Times).cpp](./5.7.3%20Linked-list%20Insertion%20At%20Begnning%20(Multiple%20Times).cpp) | Inserts multiple nodes at the beginning using a head pointer passed by reference. | Available |
+| 5.7.4 | [Linked-list Insertion At End.cpp](./5.7.4%20Linked-list%20Insertion%20At%20End.cpp) | Inserts a new node at the end of the list. | Available |
+| 5.7.5 | [Linked-List Insertion At Given Position.cpp](./5.7.5%20Linked-List%20Insertion%20At%20Given%20Position.cpp) | Inserts a new node at a specified position. | Available |
+| 5.7.6 | [Linked-list Deletion.cpp](./5.7.6%20Linked-list%20Deletion.cpp) | General linked-list deletion program placeholder. | Empty file |
+| 5.7.7 | [Linked-List Deletion At Beganing.cpp](./5.7.7%20Linked-List%20Deletion%20At%20Beganing.cpp) | Demonstrates deletion of the first node. | Available; review needed |
+| 5.7.8 | [Linked-List Deletion At End.cpp](./5.7.8%20Linked-List%20Deletion%20At%20End.cpp) | Deletion of the last node. | Empty file |
+| 5.7.9 | [Linked-list Deletion at Given position.cpp](./5.7.9%20Linked-list%20Deletion%20at%20Given%20position.cpp) | Deletion of a node at a specified position. | Empty file |
+| 5.7.10 | [Linked-list Searching value.cpp](./5.7.10%20Linked-list%20Searching%20value.cpp) | Searching for a value in the linked list. | Empty file |
+| 5.7.11 | [Linked-list Searching value and position.cpp](./5.7.11%20Linked-list%20Searching%20value%20and%20position.cpp) | Searching for a value and reporting its position. | Empty file |
+
+## Important Notes
+
+- Files marked **Empty file** are currently present in the repository but contain no source code yet.
+- The source file `5.7.7 Linked-List Deletion At Beganing.cpp` currently contains issues such as a duplicate `head` declaration and `Null` written with incorrect capitalization. It may not compile as it is. The original source has been left unchanged.
+- File names are preserved as they currently appear in the repository.
+
+## Compile and Run
+
+You need a C++ compiler such as **g++**.
+
+Open a terminal in this folder and compile the required source file. Use quotation marks because some filenames contain spaces.
+
+### Linux / Kali Linux
+
+```bash
+g++ "filename.cpp" -o program
+./program
+```
+
+### Windows PowerShell
+
+```powershell
+g++ "filename.cpp" -o program
+.\\program.exe
+```
+
+Replace `filename.cpp` with the exact source filename.
+
+## Folder Structure
+
+```text
+4. Linked list/
+├── README.md
+├── 5.7 Linked-List.cpp
+├── 5.7.1 Linked-List.cpp
+├── 5.7.2 Linked List Insertion At Beganning.cpp
+├── 5.7.3 Linked-list Insertion At Begnning (Multiple Times).cpp
+├── 5.7.4 Linked-list Insertion At End.cpp
+├── 5.7.5 Linked-List Insertion At Given Position.cpp
+├── 5.7.6 Linked-list Deletion.cpp
+├── 5.7.7 Linked-List Deletion At Beganing.cpp
+├── 5.7.8 Linked-List Deletion At End.cpp
+├── 5.7.9 Linked-list Deletion at Given position.cpp
+├── 5.7.10 Linked-list Searching value.cpp
+└── 5.7.11 Linked-list Searching value and position.cpp
+```
+
+---
+
+*Part of the [DSA Course repository](../../README.md). Return to the [LAB README](../README.md).*
