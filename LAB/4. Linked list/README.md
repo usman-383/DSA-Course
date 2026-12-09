@@ -1,12 +1,13 @@
 # 4. Linked List
 
-This folder contains C++ practical programs for learning **Singly Linked Lists** and their basic operations.
+This folder contains C++ practical programs for learning **Singly Linked Lists** and **Doubly Linked Lists**, including their basic operations and traversal techniques.
 
-A linked list is a linear data structure made up of nodes. Each node stores data and a pointer to the next node. The last node points to `NULL`.
+A linked list is a linear data structure made up of nodes. In a singly linked list, each node stores data and a pointer to the next node. In a doubly linked list, each node stores data and pointers to both the next and previous nodes.
 
 ## Topics Covered
 
-- Introduction to a linked lists and node structure
+### Singly Linked List
+- Introduction to a linked list and node structure
 - Creating and linking nodes
 - Traversing and displaying a linked list
 - Insertion at the beginning
@@ -17,6 +18,11 @@ A linked list is a linear data structure made up of nodes. Each node stores data
 - Deletion at a given position
 - Searching for a value
 - Searching for a value and its position
+
+### Doubly Linked List
+- Node structure with `next` and `previous` pointers
+- Creating and linking doubly linked-list nodes
+- Forward traversal
 
 ## Program List
 
@@ -34,6 +40,7 @@ A linked list is a linear data structure made up of nodes. Each node stores data
 | 5.7.9 | [Linked-list Deletion at Given position.cpp](./5.7.9%20Linked-list%20Deletion%20at%20Given%20position.cpp) | Deletes a node at a specified position. | Source code available |
 | 5.7.10 | [Linked-list Searching value.cpp](./5.7.10%20Linked-list%20Searching%20value.cpp) | Searches for a value in the linked list. | Source code available |
 | 5.7.11 | [Linked-list Searching value and position.cpp](./5.7.11%20Linked-list%20Searching%20value%20and%20position.cpp) | Searches for a value and reports its position. | Source code available |
+| 5.8 | [Double Linked-list Forwaed Traversing.cpp](./5.8%20Double%20Linked-list%20Forwaed%20Traversing.cpp) | Creates a doubly linked list with three nodes and demonstrates forward traversal. | Source code available — review note below |
 
 ## Files Without Program Code
 
@@ -42,11 +49,12 @@ After checking the actual contents of every C++ file in this folder, **two files
 1. `5.7 Linked-List.cpp` — contains only the comment `//Linked list`.
 2. `5.7.6 Linked-list Deletion.cpp` — contains only the comment `//Linked list deletion`.
 
-These files are not zero-byte files, but they have no executable C++ source code yet. The remaining ten C++ files contain source code.
+These files are not zero-byte files, but they have no executable C++ source code yet. The remaining eleven C++ files contain source code.
 
 ## Important Notes
 
 - `5.7.7 Linked-List Deletion At Beganing.cpp` has apparent compile issues: `head` is declared twice, and `Null` is used instead of the C++ null pointer constant `NULL` or `nullptr`. The original source has not been changed.
+- `5.8 Double Linked-list Forwaed Traversing.cpp` declares a global `head` pointer, but also declares a separate local `head` inside `main()`. The `displayForward()` function uses the global pointer, which remains `NULL`; therefore, the current program will not traverse the three nodes as intended. This is noted for learning purposes; the original source has not been changed.
 - The status above describes whether source code is present; it does not mean every available program has been compiled or tested.
 - File names are preserved exactly as they appear in the repository.
 
@@ -88,7 +96,8 @@ Replace `filename.cpp` with the exact source filename.
 ├── 5.7.8 Linked-List Deletion At End.cpp
 ├── 5.7.9 Linked-list Deletion at Given position.cpp
 ├── 5.7.10 Linked-list Searching value.cpp
-└── 5.7.11 Linked-list Searching value and position.cpp
+├── 5.7.11 Linked-list Searching value and position.cpp
+└── 5.8 Double Linked-list Forwaed Traversing.cpp
 ```
 
 ---
